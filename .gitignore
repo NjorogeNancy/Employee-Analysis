@@ -1,0 +1,49 @@
+# --- Python general ignores ---
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# --- Virtual environment ---
+.venv/
+env/
+venv/
+
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
+
+# --- Model artifacts ---
+*.pkl
+*.joblib
+*.h5
+*.sav
+
+# --- Streamlit cache ---
+.streamlit/
+
+# --- Data files ---
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# --- Logs ---
+*.log
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- Reports / Exports ---
+*.pdf
+*.docx
+*.xlsx
+*.csv
+
+# Keep README and code
+!README.md
